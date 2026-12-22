@@ -1,0 +1,14 @@
+{
+  "appId": "vn.tiennong.app",
+  "appName": "Tiền nong",
+  "webDir": "www",
+  "plugins": {
+    "CapacitorHttp": {
+      "enabled": true
+    },
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_tn",
+      "iconColor": "#0f5c4a"
+    }
+  }
+}
